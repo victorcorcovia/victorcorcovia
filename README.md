@@ -45,9 +45,9 @@ const victor = {
 
   focus:     ["desenvolvimento web", "APIs", "integrações", "automação"],
 
-  frontend:  ["HTML", " CSS", "JavsScript"],
+  frontend:  ["HTML", "CSS", "JavaScript"],
 
-  backend:   ["Node.js", "Firebase Functions", ],
+  backend:   ["Node.js", "Firebase Functions"],
 
   database:  ["MySQL", "Firestore"],
 
@@ -148,6 +148,8 @@ const victor = {
 <br/>
 
 ## `$` contato
+
+[Portfólio pessoal (corcovia.dev)](https://corcovia.dev/)
 
 <div align="center">
 
